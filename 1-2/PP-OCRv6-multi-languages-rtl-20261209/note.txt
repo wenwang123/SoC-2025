@@ -1,0 +1,23 @@
+# 多语言识别——阿拉伯语和希伯来语
+
+多语言识别算法目前基于paddleOCR框架进行训练，代码可直接从仓库下载，详细过程见readme.md
+
+
+## 数据集路径
+
+通过网盘分享的文件：mixed2_data_font8_20261209.zip
+链接: https://pan.baidu.com/s/1JrZ9bOUAjBTyRX_myzbQqA?pwd=gvky 提取码: gvky 
+--来自百度网盘超级会员v6的分享
+
+
+## 模型路径
+
+通过网盘分享的文件：mixed2_small_rec_font8_20261209.zip
+链接: https://pan.baidu.com/s/1jp5kShe_H3-envxEiL2SXw?pwd=srz2 提取码: srz2 
+--来自百度网盘超级会员v6的分享
+
+
+## 测试结果
+通过网盘分享的文件：test_result_20261209.zip
+链接: https://pan.baidu.com/s/1f0CfbxoTgpq6AK2ZEqLzPA?pwd=6pp6 提取码: 6pp6 
+--来自百度网盘超级会员v6的分享
