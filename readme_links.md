@@ -20,21 +20,23 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 --来自百度网盘超级会员v6的分享
 
 #### 越南语：
-1. 数据集：
+1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2/20261119/vietnamese
+2. 数据集：
 通过网盘分享的文件：vietnamese_data_20261118.zip
 链接: https://pan.baidu.com/s/17_yH6p4Mf537dVnWMOQzjA?pwd=h3w7 提取码: h3w7 
 --来自百度网盘超级会员v6的分享
-2. 模型：
+3. 模型：
 通过网盘分享的文件：vietnamese_small_rec_250.zip
 链接: https://pan.baidu.com/s/1AHP3LzIcRPQ5z93d-E6sSg?pwd=4upr 提取码: 4upr 
 --来自百度网盘超级会员v6的分享
 
 #### 阿拉伯语+希伯来语：
-1. 数据集：
+1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2/
+2. 数据集：
 通过网盘分享的文件：mixed2_data_font8_20261209.zip
 链接: https://pan.baidu.com/s/1JrZ9bOUAjBTyRX_myzbQqA?pwd=gvky 提取码: gvky 
 --来自百度网盘超级会员v6的分享
-2. 模型：
+3. 模型：
 通过网盘分享的文件：mixed2_small_rec_font8_20261209.zip
 链接: https://pan.baidu.com/s/1jp5kShe_H3-envxEiL2SXw?pwd=srz2 提取码: srz2 
 --来自百度网盘超级会员v6的分享
