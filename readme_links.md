@@ -10,11 +10,12 @@
 ### 多语言识别：
 Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 #### 需补充的7种语言：
-1. 数据集：
+1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2/PP-OCRv6-multi-languages-v3
+2. 数据集：
 通过网盘分享的文件：ocr_7lang_richbg_someocr_mix_300k.zip
 链接: https://pan.baidu.com/s/1jm7gkVumSxiz9wl41yhkqA?pwd=ekuh 提取码: ekuh 
 --来自百度网盘超级会员v6的分享
-2. 模型：
+3. 模型：
 通过网盘分享的文件：ocr7lang_small_rec_someocrmix_300k.zip
 链接: https://pan.baidu.com/s/1SbO0cpsL7_JokDBgV29iTw?pwd=ysg2 提取码: ysg2 
 --来自百度网盘超级会员v6的分享
