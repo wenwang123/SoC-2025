@@ -31,7 +31,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 --来自百度网盘超级会员v6的分享
 
 #### 阿拉伯语+希伯来语：
-1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2/
+1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2/PP-OCRv6-multi-languages-rtl-20261209
 2. 数据集：
 通过网盘分享的文件：mixed2_data_font8_20261209.zip
 链接: https://pan.baidu.com/s/1JrZ9bOUAjBTyRX_myzbQqA?pwd=gvky 提取码: gvky 
