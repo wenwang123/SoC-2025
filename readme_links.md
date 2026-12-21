@@ -1,6 +1,5 @@
-##OCR模块：
-
-###版面分析：
+## OCR模块：
+### 版面分析：
 1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-1
 2. 模型：
 通过网盘分享的文件：models_openvino.zip
@@ -8,11 +7,9 @@
 --来自百度网盘超级会员v1的分享
 
 
-###多语言识别：
-
+### 多语言识别：
 Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
-
-####需补充的7种语言：
+#### 需补充的7种语言：
 1. 数据集
 通过网盘分享的文件：ocr_7lang_richbg_someocr_mix_300k.zip
 链接: https://pan.baidu.com/s/1jm7gkVumSxiz9wl41yhkqA?pwd=ekuh 提取码: ekuh 
@@ -22,7 +19,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 链接: https://pan.baidu.com/s/1SbO0cpsL7_JokDBgV29iTw?pwd=ysg2 提取码: ysg2 
 --来自百度网盘超级会员v6的分享
 
-####越南语：
+#### 越南语：
 1. 数据集：
 通过网盘分享的文件：vietnamese_data_20261118.zip
 链接: https://pan.baidu.com/s/17_yH6p4Mf537dVnWMOQzjA?pwd=h3w7 提取码: h3w7 
@@ -32,7 +29,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 链接: https://pan.baidu.com/s/1AHP3LzIcRPQ5z93d-E6sSg?pwd=4upr 提取码: 4upr 
 --来自百度网盘超级会员v6的分享
 
-####阿拉伯语+希伯来语：
+#### 阿拉伯语+希伯来语：
 1. 数据集：
 通过网盘分享的文件：mixed2_data_font8_20261209.zip
 链接: https://pan.baidu.com/s/1JrZ9bOUAjBTyRX_myzbQqA?pwd=gvky 提取码: gvky 
@@ -43,7 +40,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 --来自百度网盘超级会员v6的分享
 
 
-###公式识别：
+### 公式识别：
 1. Github链接：https://github.com/ZY1234-pixel/SoC-2025/tree/main/1-4
 2. 模型
 通过网盘分享的文件：formula
@@ -54,15 +51,14 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 
 
 
-##畸变矫正模块：
-
-###云端实例分割：
+## 畸变矫正模块：
+### 云端实例分割：
 1. Github链接：https://github.com/wenwang123/SoC-2025/tree/4-dewarp/4-dewarp/rf-detr-seg
 2. 云端实例分割模型rfdetr权重：
 链接: https://pan.baidu.com/s/1nejGCVX4BT_jXqcDi4g1VA?pwd=ia6g 提取码: ia6g
 
 
-###角点检测：
+### 角点检测：
 1. Github链接：https://github.com/ZY1234-pixel/SoC-2025/tree/4-dewarp/4-dewarp/Yolov8_Pose
 在推理测添加了针对单目标的多个候选角点排列融合方法，可以在一定程度上提高角点检测的精度
 2. 数据集
@@ -75,13 +71,13 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 包含：云端模型权重及推理代码、doccorn数据集标注错误的清单、新的端侧模型权重
 
 
-###形变场生成：
+### 形变场生成：
 1. Github链接：
 2. 模型： https://pan.baidu.com/s/1GFa2IGMWStVLVl_FXI6yEA?pwd=jfya 提取码: jfya
 
 
 
-##去水印模块：
+## 去水印模块：
 水印mask检测模型
 通过网盘分享的文件：mask_model_v4
 链接: https://pan.baidu.com/s/1k0i2KhL7Gvu1uKbZqBADag?pwd=w2w2 提取码: w2w2 
@@ -89,7 +85,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 
 
 
-##去屏纹模块：
+## 去屏纹模块：
 去屏纹模型
 通过网盘分享的文件：models_MZNet
 链接: https://pan.baidu.com/s/18puh-BM1vge46GsySmbSPg?pwd=v86p 提取码: v86p 
@@ -97,7 +93,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 
 
 
-##去污模块：
+## 去污模块：
 1. Github链接：https://github.com/wenwang123/SoC-2025/tree/4-2dewarp/%EF%BC%88%E5%B7%B2%E6%9A%82%E5%81%9C%EF%BC%89%E7%AE%97%E6%B3%95%E4%BC%98%E5%8C%96%E6%A8%A1%E5%9D%97/ImageDecontaminationV2
 2. 数据集路径&模型路径
 通过网盘分享的文件：ImageDecontaminationV2权重文件以及数据集.zip
