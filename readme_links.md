@@ -72,13 +72,14 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 
 
 ### 形变场生成：
-1. Github链接：
+1. Github链接：https://github.com/wenwang123/SoC-2025/tree/4-dewarp/4-dewarp/DocDewarpv2
 2. 模型： https://pan.baidu.com/s/1GFa2IGMWStVLVl_FXI6yEA?pwd=jfya 提取码: jfya
 
 
 
 ## 去水印模块：
-水印mask检测模型：
+1. Github链接：https://github.com/ZY1234-pixel/SoC-2025/tree/main/3-2
+2. 水印mask检测模型：
 通过网盘分享的文件：mask_model_v4
 链接: https://pan.baidu.com/s/1k0i2KhL7Gvu1uKbZqBADag?pwd=w2w2 提取码: w2w2 
 --来自百度网盘超级会员v2的分享
@@ -86,7 +87,8 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 
 
 ## 去屏纹模块：
-去屏纹模型：
+1. Github链接：https://github.com/wenwang123/SoC-2025/tree/main/3-1
+2. 去屏纹模型：
 通过网盘分享的文件：models_MZNet
 链接: https://pan.baidu.com/s/18puh-BM1vge46GsySmbSPg?pwd=v86p 提取码: v86p 
 --来自百度网盘超级会员v2的分享
