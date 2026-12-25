@@ -58,7 +58,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 ### 云端实例分割：
 1. Github链接：https://github.com/wenwang123/SoC-2025/tree/4-dewarp/4-dewarp/rf-detr-seg
 2. 云端实例分割模型rfdetr权重：
-链接: https://pan.baidu.com/s/1nejGCVX4BT_jXqcDi4g1VA?pwd=ia6g 提取码: ia6g
+链接: https://pan.baidu.com/s/1htexNSU73Ya-Q_74upA0aQ?pwd=c4re 提取码: c4re
 
 
 ### 角点检测：
