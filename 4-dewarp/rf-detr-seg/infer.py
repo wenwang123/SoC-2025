@@ -7,10 +7,10 @@ from PIL import Image
 import torch
 ROOT = Path(__file__).resolve().parent
 
-INPUT_PATH = ROOT.parent / "TEST_dewarp"
-CHECKPOINT_PATH = ROOT / "checkpoints/checkpoint_best_business_hd95.pth"
-OUTPUT_DIR = ROOT / "outputs"
-OUTPUT_MODE = "production"  # "production" 保存实例 Mask，"debug" 保存叠加图
+INPUT_PATH = ROOT.parent / "badcase_test" / "Dewarp_benchmark"
+CHECKPOINT_PATH = ROOT / "checkpoints/checkpoint_best_hd95.pth"
+OUTPUT_DIR = ROOT / "seg_outputs"
+OUTPUT_MODE = "debug"  # "production" 保存实例 Mask，"debug" 保存叠加图
 DEVICE = "cuda"  # "cuda" 使用 BF16，"cpu" 使用 FP32
 SCORE_THRESHOLD = 0.4
 MAX_DETECTIONS = 8
