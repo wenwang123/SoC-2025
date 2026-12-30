@@ -60,7 +60,7 @@ Github链接：https://github.com/wenwang123/SoC-2025/tree/main/1-2
 2. 云端实例分割模型rfdetr权重：
 链接: https://pan.baidu.com/s/1htexNSU73Ya-Q_74upA0aQ?pwd=c4re 提取码: c4re
 ### 端侧语义分割：
-1、
+1、GIthub链接: https://github.com/wenwang123/SoC-2025/tree/4-dewarp/4-dewarp/Lightweight-Segmentation-Only-Inference
 2、模型权重: https://pan.baidu.com/s/1G5lXg_jZzvw4HTh0M3SIXg?pwd=s38u 提取码: s38u 
 
 
