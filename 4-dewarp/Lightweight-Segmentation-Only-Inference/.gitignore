@@ -1,0 +1,18 @@
+# Local checkpoints and exports
+*.pth
+*.pt
+*.onnx
+*.ncnn.bin
+*.ncnn.param
+
+# Local inputs, results and timing logs
+/images/
+/img_out*/
+inference_timing.csv
+inference_timing_summary.txt
+
+# Local development environment
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
